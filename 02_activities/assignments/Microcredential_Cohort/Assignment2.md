@@ -54,7 +54,29 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+CUSTOMER ADDRESS TABLE
+Arhciture 1: In this design the data will be overwritten and only the most current 
+address will be saved. This is type 1.
+
+- address_id
+- customer_id
+- address
+- postal_code
+- city
+- province
+- country
+
+Arhciture 2: In this design the data will preserve historical data of customer addresses 
+by allowing multiple addresses from the same customer. This is type 2.
+
+- address_id
+- customer_id
+- address
+- postal_code
+- city
+- province
+- country
+- effective_date
 ```
 
 ***
